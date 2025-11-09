@@ -140,7 +140,7 @@ export default function Home() {
               onClick={() => setShowDemoModal(true)}
               className="px-4 py-2 rounded-lg border border-white/20 hover:border-[#1CE783] hover:bg-[#1CE783]/10 transition-all text-sm"
             >
-              Book Free Demo
+              Book Demo
             </button>
           </div>
         </header>
@@ -161,7 +161,7 @@ export default function Home() {
               onClick={() => setShowDemoModal(true)}
               className="px-8 py-4 rounded-lg bg-[#1CE783] text-black font-semibold hover:bg-[#1CE783]/90 transition-all"
             >
-              Book a Free Demo
+              Book Demo
             </button>
             <a
               href="#products"
@@ -483,6 +483,7 @@ export default function Home() {
               </div>
               <span className="font-semibold">PromptEdge</span>
             </div>
+
             <div className="text-sm text-white/60">
               © 2025 PromptEdge Technologies
             </div>
@@ -502,7 +503,7 @@ export default function Home() {
             <div className="p-10">
               <div className="flex justify-between items-center mb-10">
                 <div>
-                  <h2 className="text-4xl font-bold text-white">Book a Free Demo</h2>
+                  <h2 className="text-4xl font-bold text-white">Book Demo</h2>
                   <p className="text-white/60 mt-2 text-lg">Schedule a personalized demonstration of our AI systems</p>
                 </div>
                 <button
