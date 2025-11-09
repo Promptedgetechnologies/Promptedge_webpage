@@ -1,0 +1,21 @@
+✅ Python Backend is Running!
+
+The backend server is running on: http://localhost:8001
+
+To connect the frontend to use the Python backend:
+
+1. Create a file named .env.local in the root directory (C:\Users\ADMIN\promptedgetech\.env.local)
+
+2. Add these lines to .env.local:
+   NEXT_PUBLIC_USE_PYTHON_BACKEND=true
+   NEXT_PUBLIC_API_URL=http://localhost:8001
+
+3. Restart your Next.js development server (npm run dev)
+
+The chatbot will now use the Python backend instead of the Next.js API route.
+
+Test the backend:
+- API Docs: http://localhost:8001/docs
+- Health Check: http://localhost:8001/api/health
+- Root: http://localhost:8001/
+
